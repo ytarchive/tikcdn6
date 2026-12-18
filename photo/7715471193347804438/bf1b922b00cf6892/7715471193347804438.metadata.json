@@ -1,0 +1,275 @@
+{
+  "id": "7715471193347804438",
+  "desc": "#onthisday ",
+  "createTime": "1796398130",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7715471193347804438",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=gG1gdJq6pMWNvVYb%2FW1ZO2n5%2FvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=gG1gdJq6pMWNvVYb%2FW1ZO2n5%2FvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "6684743319773692933",
+    "shortId": "",
+    "uniqueId": "clockworkbear",
+    "nickname": "ClockworkBear",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/991c4238a12a5fd0c888bae512ac20f8~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aef319d6&x-expires=1797804000&x-signature=kyNf4fz5WuM3vvg3UdpyQsQh%2F%2Bo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/991c4238a12a5fd0c888bae512ac20f8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=edecff22&x-expires=1797804000&x-signature=51D72VTBC5JyMQSv2Sv3aEYfvtc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/991c4238a12a5fd0c888bae512ac20f8~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=86163ce4&x-expires=1797804000&x-signature=syrjp4w%2F%2BK1z5tQNWIXut8ISJdU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "Based in the UK, I'm many things! Enby, Bi, Polyam, Pagan, gamer, larper, cosplayer, writer. 18+ only. MDNI",
+    "createTime": 1572772068,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAEsWl2N5HI64feYruteJw6YpflXnSjE2cXwNHVJxD7olVCzmY6mhE0ld7dNAcbqDh",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 1,
+    "stitchSetting": 1,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 3,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7026097100504958978",
+    "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+    "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/90cadc76cd524b418279323555fba283",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/os87r8AAvBpcAyW7A6iZnOLAiAj5rCLUExwEY~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/os87r8AAvBpcAyW7A6iZnOLAiAj5rCLUExwEY~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/os87r8AAvBpcAyW7A6iZnOLAiAj5rCLUExwEY~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "authorName": "Paul McCartney",
+    "original": false,
+    "private": false,
+    "duration": 60,
+    "album": "McCartney II - Archive Edition",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 60,
+      "preciseShootDuration": 60,
+      "preciseAuditionDuration": 60,
+      "preciseVideoDuration": 60
+    },
+    "isCopyrighted": true,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 1,
+          "SongId": "1440953981",
+          "Token": {
+            "AppleMusicToken": {
+              "DeveloperToken": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ikc2Q0dLMjdWQzMifQ.eyJleHAiOjE3OTc4MjU0MDAsImlhdCI6MTc5NzU2NjIwMCwiaXNzIjoiTUo3OTdEOFU2RiJ9.dbwEzMF-IDiVM5jajcI0xq8chwqvuQPu6vMa9gbsnX9TbnfuWJsqdEfWUoxDvTP6glB0tu1Wr84i4YT0Ef1ihA"
+            }
+          },
+          "MetaSongId": "6732312792826644482"
+        },
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "1SV1fxF65n9NhRHp3KlBuu",
+          "MetaSongId": "6732312792826644482"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 60
+  },
+  "challenges": [
+    {
+      "id": "8525756",
+      "title": "onthisday",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 142100,
+    "shareCount": 10500,
+    "commentCount": 264,
+    "playCount": 1200000,
+    "collectCount": "14939"
+  },
+  "statsV2": {
+    "diggCount": "142100",
+    "shareCount": "10500",
+    "commentCount": "264",
+    "playCount": "1200000",
+    "collectCount": "14939",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 0,
+      "end": 10,
+      "hashtagId": "8525756",
+      "hashtagName": "onthisday",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 23600,
+    "followingCount": 603,
+    "heart": 1100000,
+    "heartCount": 1100000,
+    "videoCount": 4844,
+    "diggCount": 70700,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [
+    {
+      "stickerText": [
+        "ON THIS DAY",
+        "4 Dec 2025"
+      ],
+      "stickerType": 4
+    }
+  ],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=gG1gdJq6pMWNvVYb%2FW1ZO2n5%2FvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=8SyDgkT%2F4OpFu8TwoN8eWrbf0Z4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1920
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=gG1gdJq6pMWNvVYb%2FW1ZO2n5%2FvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=8SyDgkT%2F4OpFu8TwoN8eWrbf0Z4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 1920
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=gG1gdJq6pMWNvVYb%2FW1ZO2n5%2FvY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4546527735fa4dce912796c6108eceb1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797804000&x-signature=8SyDgkT%2F4OpFu8TwoN8eWrbf0Z4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 1080,
+      "imageHeight": 1920
+    },
+    "title": ""
+  },
+  "locationCreated": "GB",
+  "suggestedWords": [
+    "wonderful christmas time",
+    "wonderful christmas time witchcraft",
+    "ryan george",
+    "Paul Mccartney",
+    "christmas",
+    "On This Day",
+    "christmas song",
+    "christmastime",
+    "christmas dances",
+    "on this day filter"
+  ],
+  "contents": [
+    {
+      "desc": "#onthisday ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 0,
+          "end": 10,
+          "hashtagId": "8525756",
+          "hashtagName": "onthisday",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "un",
+  "textTranslatable": false,
+  "titleLanguage": "un",
+  "titleTranslatable": false,
+  "authorStatsV2": {
+    "followerCount": "23600",
+    "followingCount": "603",
+    "heart": "1100000",
+    "heartCount": "1100000",
+    "videoCount": "4844",
+    "diggCount": "70700",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "clockworkbear",
+  "date": "2026-12-04T15:28:50",
+  "post_type": "image"
+}
